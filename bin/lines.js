@@ -60,6 +60,7 @@ var westgateTeamNames = new Set([
 ]);
 
 var westgateTeamNameFixes = {
+	'49\'ERS': '49ERS',
 	BUCCANERS: 'BUCCANEERS',
 	BELGALS: 'BENGALS',
 	COMANDERS: 'COMMANDERS'
